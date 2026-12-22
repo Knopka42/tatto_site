@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #1f1c19;
+  --color-surface: #272523;
+  --color-surface-elevated: #363534;
+  --color-accent: #bd1b1b;
+  --color-accent-hover: #d92323;
+  --color-text: #f3f1ee;
+  --color-text-muted: #b5b0a8;
+  --color-border-light: #e5e2dc;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+  --font-serif: "Times New Roman", Georgia, "Playfair Display", serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-hover);
+    outline-offset: 3px;
+  }
+
+  dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.75);
+  }
+}

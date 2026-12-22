@@ -1,0 +1,12 @@
+{
+  "name": "varb-tattoo",
+  "private": true,
+  "scripts": {
+    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./css/styles.css --minify",
+    "watch": "npx @tailwindcss/cli -i ./src/input.css -o ./css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.0.0"
+  }
+}
